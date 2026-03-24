@@ -1,0 +1,22 @@
+.movie-card {
+  background-color: #F2EAE0;
+  width: fit-content;
+  border-radius: 10px;
+  color: #000000;
+}
+
+.movie-link {
+  text-decoration: none;
+}
+
+
+.movie-card img {
+  width: 100%;
+  max-width: 400px;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.movie-card .movie-data {
+  padding: 0px 10px 10px 10px;
+}
