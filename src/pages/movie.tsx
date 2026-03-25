@@ -39,19 +39,19 @@ const Movie = () => {
               <p className="rating">⭐ {movie.vote_average}</p>
 
               <p className="runtime">{movie.runtime} min</p>
+
+              <div className="movie-details">
+                <h2>Sinopsis</h2>
+                <p>{movie.overview}</p>
+
+                <div className="extra">
+                  <p><strong>Idioma:</strong> {movie.original_language}</p>
+                  <p><strong>Estado:</strong> {movie.status}</p>
+                  <p><strong>Votos:</strong> {movie.vote_count}</p>
+                </div>
+              </div>
             </div>
           </div>
-        </div>
-      </div>
-
-      <div className="movie-details">
-        <h2>Sinopsis</h2>
-        <p>{movie.overview}</p>
-
-        <div className="extra">
-          <p><strong>Idioma:</strong> {movie.original_language}</p>
-          <p><strong>Estado:</strong> {movie.status}</p>
-          <p><strong>Votos:</strong> {movie.vote_count}</p>
         </div>
       </div>
     </div>
